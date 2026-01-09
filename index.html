@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Neon Cat Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+
+        <!-- UI Overlay -->
+        <div id="ui-overlay">
+            <!-- Score Display -->
+            <div id="score-display">
+                <div id="current-score">0</div>
+                <div id="coin-count">0</div>
+            </div>
+
+            <!-- Start Screen -->
+            <div id="start-screen" class="screen">
+                <h1>NEON CAT RUNNER</h1>
+                <p class="subtitle">A Cyberpunk Endless Runner</p>
+                <div class="controls-info">
+                    <p>A/D or Arrow Keys - Switch Lanes</p>
+                    <p>Space or Up Arrow - Jump</p>
+                    <p class="mobile-hint">Mobile: Swipe to move, Tap to jump</p>
+                </div>
+                <button id="start-button">START RUNNING</button>
+            </div>
+
+            <!-- Game Over Screen -->
+            <div id="game-over-screen" class="screen hidden">
+                <h1>GAME OVER</h1>
+                <div id="final-score">Score: 0</div>
+                <div id="high-score">High Score: 0</div>
+                <button id="restart-button">RUN AGAIN</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js and dependencies from CDN -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <!-- Game Scripts -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
